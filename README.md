@@ -19,6 +19,10 @@
 
 <br><br>
 
+<img src="https://img.shields.io/badge/🎓%20Faculty-Khairum%20Islam%20Seme-6C63FF?style=for-the-badge">
+
+<br><br>
+
 <img src="https://img.shields.io/badge/🗄️%20Database-Oracle%2012c+-F80000?style=for-the-badge">
 <img src="https://img.shields.io/badge/⚙️%20PL%2FSQL-6C63FF?style=for-the-badge">
 <img src="https://img.shields.io/badge/🌐%20Oracle%20APEX-243B55?style=for-the-badge">
