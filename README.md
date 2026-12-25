@@ -5,7 +5,7 @@
 
 <br>
 
-# 🛒 Smart Grocery Shop Database
+# 🛒 Grocery Shop Management System
 
 ### Designed Using Oracle SQL, PL/SQL & APEX
 
