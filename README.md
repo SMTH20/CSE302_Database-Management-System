@@ -1,10 +1,11 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:6C63FF&height=230&section=header&text=Grocery%20Shop%20Management%20System&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Billing%2C%20Inventory%20%26%20Expiry%20Control%20in%20Oracle&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:141E30,50:243B55,100:6C63FF&height=250&section=header&text=Grocery%20Shop%20Management%20System&fontSize=35&fontColor=ffffff&animation=twinkling&stroke=6C63FF&strokeWidth=2&desc=Billing%2C%20Inventory%20%26%20Expiry%20Control%20in%20Oracle&descAlignY=75&descSize=16" width="100%"/>
 
 <br>
 
-## 🛒 Smart Grocery Shop Database
+# 🛒 Smart Grocery Shop Database
 
 ### Designed Using Oracle SQL, PL/SQL & APEX
 
@@ -38,11 +39,11 @@ Stock is updated automatically by **triggers**, bills are created by a **stored 
 
 ## 🎯 Project Objectives
 
-* 🗂️ Design a relational database normalized up to **3NF**
-* 📦 Keep inventory correct after every purchase and sale
-* 🚫 Block the sale of expired products
-* 🧾 Generate customer bills with payment
-* 📊 Produce useful business reports
+- 🗂️ Design a relational database normalized up to **3NF**
+- 📦 Keep inventory correct after every purchase and sale
+- 🚫 Block the sale of expired products
+- 🧾 Generate customer bills with payment
+- 📊 Produce useful business reports
 
 ---
 
@@ -101,13 +102,13 @@ Stock is updated automatically by **triggers**, bills are created by a **stored 
 Select Customer & Products
           │
           ▼
-    Check Expiry ──── Expired ────► ❌ Bill Cancelled
+   Check Expiry ──── Expired ────► ❌ Bill Cancelled
           │
           ▼
-    Check Stock ───── Not Enough ─► ❌ Bill Cancelled
+   Check Stock ───── Not Enough ─► ❌ Bill Cancelled
           │
           ▼
- Reduce Stock → Save Payment → 🧾 Print Bill
+Reduce Stock → Save Payment → 🧾 Print Bill
 ```
 
 ---
@@ -115,21 +116,27 @@ Select Customer & Products
 ## 🖥️ APEX App Screenshots
 
 ### 🧾 Customer Bills
+
 <img src="screenshots/1_customer_bill_bd.png" alt="Customer bills" width="100%">
 
 ### 🚫 Expired Product Blocked
+
 <img src="screenshots/2_expired_product_error.png" alt="Expired product error" width="70%">
 
 ### ⏳ Expiring Soon
+
 <img src="screenshots/3_expiring_soon.png" alt="Expiring soon" width="100%">
 
 ### 📊 Sales by Category
+
 <img src="screenshots/4_sales_by_category.png" alt="Sales by category" width="100%">
 
 ### 🚚 Top Supplier
+
 <img src="screenshots/5_top_supplier.png" alt="Top supplier" width="100%">
 
 ### 🏆 Loyal Customer
+
 <img src="screenshots/6_loyal_customer_bd.png" alt="Loyal customer" width="100%">
 
 ---
@@ -140,9 +147,9 @@ Select Customer & Products
 Grocery-Shop-Management-System/
 │
 ├── 📂 screenshots/
-├── 📄 grocery_shop_bd.sql     → Tables, triggers, data, queries, procedures
-├── 📄 apex_setup_bd.sql       → Database setup for APEX
-├── 📄 bill_extras_bd.sql      → APEX views and billing table
+├── 📄 grocery_shop_bd.sql
+├── 📄 apex_setup_bd.sql
+├── 📄 bill_extras_bd.sql
 ├── 🖼️ er_diagram.png
 └── 📄 README.md
 ```
@@ -173,10 +180,15 @@ In **SQL Developer**, open the file and press **F5**.
 SET SERVEROUTPUT ON
 
 DECLARE
-  v_sale sale.sale_id%TYPE;
+    v_sale sale.sale_id%TYPE;
 BEGIN
-  generate_bill(4, SYS.ODCINUMBERLIST(1, 4, 14),
-                   SYS.ODCINUMBERLIST(2, 1, 1), 'UPI', v_sale);
+    generate_bill(
+        4,
+        SYS.ODCINUMBERLIST(1, 4, 14),
+        SYS.ODCINUMBERLIST(2, 1, 1),
+        'UPI',
+        v_sale
+    );
 END;
 /
 ```
@@ -185,36 +197,38 @@ END;
 
 ## 🔮 Future Improvements
 
-* 📅 Batch-wise expiry date tracking
-* 🛍️ Any number of products per bill in the APEX app
-* 🔔 Low stock alerts
-* 💰 Profit reports
+- 📅 Batch-wise expiry date tracking
+- 🛍️ Any number of products per bill in the APEX app
+- 🔔 Low stock alerts
+- 💰 Profit reports
 
 ---
 
 ## 🎓 Learning Outcomes
 
-* ER modelling and normalization
-* Constraints, joins and grouping
-* Triggers and stored procedures
-* Building an app with Oracle APEX
+- ER modelling and normalization
+- Constraints, joins and grouping
+- Triggers and stored procedures
+- Building an app with Oracle APEX
 
 ---
 
 <div align="center">
 
-## ⭐ Thanks for Visiting!
+## ⭐ Thanks for Exploring Our Project!
 
 ### 🛒 Grocery Shop Management System
 
-📦 **Stock**   →   🧾 **Bill**   →   💳 **Payment**
+**Smart Inventory • Secure Billing • Better Management**
 
 <br>
 
-### ⚽ Football • Code • Passion
+### 💻 BUILDING IDEAS INTO REALITY
 
-**Keep Coding ⚡ Keep Learning 🚀**
+**Learn • Build • Innovate • Grow 🚀**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:243B55,100:141E30&height=160&section=footer&text=LEGENDS%20NEVER%20STOP%20%F0%9F%90%90&fontSize=28&fontColor=ffffff&animation=twinkling&fontAlignY=65" width="100%"/>
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:6C63FF,50:243B55,100:141E30&height=180&section=footer&text=THANK%20YOU%20FOR%20VISITING&fontSize=28&fontColor=ffffff&animation=twinkling&stroke=6C63FF&strokeWidth=2" width="100%"/>
 
 </div>
