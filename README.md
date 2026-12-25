@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:141E30,50:243B55,100:6C63FF&height=250&section=header&text=Grocery%20Shop%20Management%20System&fontSize=35&fontColor=ffffff&animation=twinkling&stroke=6C63FF&strokeWidth=2&desc=Billing%2C%20Inventory%20%26%20Expiry%20Control%20in%20Oracle&descAlignY=75&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:6C63FF&height=230&section=header&text=Grocery%20Shop%20Management%20System&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Billing%20%7C%20Inventory%20%7C%20Expiry%20Control&descSize=17&descAlignY=58" width="100%"/>
 
 <br>
 
@@ -147,6 +147,13 @@ Reduce Stock → Save Payment → 🧾 Print Bill
 Grocery-Shop-Management-System/
 │
 ├── 📂 screenshots/
+│   ├── 1_customer_bill_bd.png
+│   ├── 2_expired_product_error.png
+│   ├── 3_expiring_soon.png
+│   ├── 4_sales_by_category.png
+│   ├── 5_top_supplier.png
+│   └── 6_loyal_customer_bd.png
+│
 ├── 📄 grocery_shop_bd.sql
 ├── 📄 apex_setup_bd.sql
 ├── 📄 bill_extras_bd.sql
@@ -229,6 +236,6 @@ END;
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:6C63FF,50:243B55,100:141E30&height=180&section=footer&text=THANK%20YOU%20FOR%20VISITING&fontSize=28&fontColor=ffffff&animation=twinkling&stroke=6C63FF&strokeWidth=2" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:243B55,100:141E30&height=170&section=footer&text=CODE%20%7C%20CREATE%20%7C%20INNOVATE&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=65" width="100%"/>
 
 </div>
